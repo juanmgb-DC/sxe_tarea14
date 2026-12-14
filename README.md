@@ -2,32 +2,32 @@
 # Tarea 14
 
 **Gestor de Odoo con la demo (Odoo) y la copia de la demo (demo_rest)**
-![alt text](image-1.png)
+![alt text](capturas/image-1.png)
 
 **Consulta en la base demo**
-![alt text](image.png)
+![alt text](capturas/image.png)
 
 **Consulta en base demo_rest**
-![alt text](image-2.png)
+![alt text](capturas/image-2.png)
 
 **Personas de contacto con su empresa y país**
-![alt text](image-3.png)
+![alt text](capturas/image-3.png)
 
 **Clientes con más de dos facturas confirmadas**
-![alt text](image-4.png)
+![alt text](capturas/image-4.png)
 
 **Comprobación de las facturas agrupadas**
-![alt text](image-5.png)
+![alt text](capturas/image-5.png)
 
 **Empresas sin ninguna factura**
-![alt text](image-6.png)
+![alt text](capturas/image-6.png)
 
 **Productos ordenados por precio de venta**
-![alt text](image-7.png)
-![alt text](image-8.png)
+![alt text](capturas/image-7.png)
+![alt text](capturas/image-8.png)
 
 **Consulta filtrada por mejores clientes**
-![alt text](image-9.png)
+![alt text](capturas/image-9.png)
 
 
 ## Preguntas ejercicio 2 ->
@@ -38,39 +38,39 @@
 
 
 **Creacion de la tabla vistas_comerciales**
-![alt text](image-10.png)
+![alt text](capturas/image-10.png)
 
 **Insercion de 3 visitas**
-![alt text](image-11.png)
+![alt text](capturas/image-11.png)
 
 **Visita marcada como conseguido**
-![alt text](image-12.png)
+![alt text](capturas/image-12.png)
 
 **Eliminacion de una visita**
-![alt text](image-13.png)
+![alt text](capturas/image-13.png)
 
 **Error**
-![alt text](image-14.png)
+![alt text](capturas/image-14.png)
 
 
 **Correos antes**
-![alt text](image-15.png)
+![alt text](capturas/image-15.png)
 
 **Dominio de correos modificado**
-![alt text](image-16.png)
+![alt text](capturas/image-16.png)
 
 **Correo modificado en demo_rest**
-![alt text](image-17.png)
+![alt text](capturas/image-17.png)
 
 **Recursos durante la carga**
-![alt text](image-18.png)
-![alt text](image-19.png)
+![alt text](capturas/image-18.png)
+![alt text](capturas/image-19.png)
 
 **Plan de ejeucion sin indice**
-![alt text](image-20.png)
+![alt text](capturas/image-20.png)
 
 **Plan de ejecucion con indice**
-![alt text](image-21.png)
+![alt text](capturas/image-21.png)
 
 
 # Incidencias
